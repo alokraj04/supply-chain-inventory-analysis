@@ -1,0 +1,7 @@
+duckdb
+pandas
+matplotlib
+seaborn
+streamlit
+plotly
+jupyter
